@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lançamento do Livro - Confirmação de Presença</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in">Superando a Rejeição</h1>
+            <p class="subtitle fade-in">Um convite exclusivo para o lançamento do novo livro de Fernanda Cunha</p>
+            <div class="scroll-indicator">
+                <span>Role para baixo</span>
+                <div class="arrow"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="quote-section">
+            <div class="container overflow-hidden">
+                <blockquote class="main-quote fade-in">
+                    "A mensagem é simples e poderosa: perdoe, prossiga, levante-se e frustre a expectativa do inimigo."
+                </blockquote>
+            </div>
+        </section>
+
+        <section id="details" class="section">
+            <div class="container">
+                <div class="details-grid">
+                    <div class="details-text">
+                        <h2 class="section-title">O Evento</h2>
+                        <p>Junte-se a nós para uma noite inesquecível de literatura, conversa e celebração. O autor
+                            estará presente para uma sessão de autógrafos e um debate sobre os mistérios que compõem sua
+                            nova obra.</p>
+
+                        <div class="info-block">
+                            <div class="info-item">
+                                <span class="label">Data</span>
+                                <span class="value">18 de Abril de 2026</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="label">Horário</span>
+                                <span class="value">19:00h</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="label">Local</span>
+                                <span class="value">Igreja Ev. Assembleia de Deus – Ministério do Belém (Setor
+                                    116)<br>Av. do Cursino, 2028 - Jardim da Saúde</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- <div class="details-image">
+                        <div class="book-mockup">
+                            <img src="images/5.png" alt="Livro Superando a Rejeição" class="book-cover">
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+
+        <section id="rsvp" class="section rsvp-section">
+            <div class="container">
+                <div class="rsvp-card">
+                    <h2 class="section-title text-center">Confirmação de Presença</h2>
+                    <p class="text-center">Por favor, confirme sua presença até o dia 15 de Abril.</p>
+
+                    <form id="rsvpForm" class="rsvp-form">
+                        <div class="form-group">
+                            <label for="name">Nome do(s) Convidado(s)</label>
+                            <input type="text" id="name" name="name" required placeholder="Quem virá com você?">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests">Quantas pessoas no total?</label>
+                            <select id="guests" name="guests">
+                                <option value="1" selected>Apenas eu</option>
+                                <option value="2">2 pessoas</option>
+                                <option value="3">3 pessoas</option>
+                                <option value="4">4 pessoas</option>
+                                <option value="5">5 pessoas</option>
+                                <option value="6">Mais de 5</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensagem para a Fernanda (Opcional)</label>
+                            <textarea id="message" name="message" rows="3"
+                                placeholder="Deixe uma mensagem carinhosa..."></textarea>
+                        </div>
+
+                        <button type="submit" id="submitBtn" class="btn-primary">
+                            <span>Confirmar Presença</span>
+                            <div class="loader" id="loader"></div>
+                        </button>
+
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="section bg-white">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="author-info">
+                        <h2 class="section-title">Sobre a Autora</h2>
+                        <p><strong>Fernanda Cunha</strong> é casada, mãe de três filhos e membro da Assembleia de Deus -
+                            Ministério do Belém. Ministra o Evangelho desde cedo, dedicando-se com zelo à proclamação da
+                            Palavra de Deus em diversas regiões do Brasil.</p>
+                        <p>Estudante de Teologia, tem consagrado sua vida ao serviço do Reino, unindo conhecimento
+                            bíblico e sensibilidade espiritual.</p>
+
+                        <div class="contact-links">
+                            <a href="https://instagram.com/oficial_fernandacunhaa" target="_blank"
+                                class="contact-item">Instagram: @oficial_fernandacunhaa</a>
+                            <!-- <a href="mailto:oziasvilarinho@hotmail.com" class="contact-item">E-mail:
+                                oziasvilarinho@hotmail.com</a> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Lançamento do Livro - Fernanda Cunha. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
